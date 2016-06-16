@@ -2,11 +2,11 @@
 
 Le wiki a pour vocation d'être le référentiel des informations du projet.
 A décrire ici :
-* Les normes de développements
-* Les choix d'architecture
-* Les principes de la solution
-* Les points d'attention techniques 
-* Les informations diverses à partager
-    * Les comptes d'accès
+* [[Les normes de développements|development-standards]]
+* [[Les choix d'architecture|architecture-principles]]
+* [[Les principes de la solution|solution-principles]]
+* [[Les points d'attention techniques|technical-focus]]
+* [[Les informations diverses à partager|miscallenous-infos]]
+    * Les outils
     * Les jeux de données
     * etc
