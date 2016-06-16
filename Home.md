@@ -7,6 +7,6 @@ A décrire ici :
 * Les principes de la solution
 * Les points d'attention techniques 
 * Les informations diverses à partager
-** Les comptes d'accès
-** Les jeux de données
-** etc
+    * Les comptes d'accès
+    * Les jeux de données
+    * etc
