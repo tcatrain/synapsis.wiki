@@ -1,4 +1,4 @@
-# Welcome to the synapsis wiki!
+# Welcome to the SynapsIs wiki!
 
 Le wiki a pour vocation d'être le référentiel des informations du projet.
 A décrire ici :
