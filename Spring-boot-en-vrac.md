@@ -31,7 +31,7 @@ Main en configuration minimale:
 
 
 
-@SpringBootApplication  Remplace: @Configuration @EnableAutoConfiguration @ComponentScan
+`@SpringBootApplication ` Remplace:` @Configuration @EnableAutoConfiguration @ComponentScan`
 
 
 Le main scannerait donc par défaut tous les sous-packages.
@@ -40,15 +40,15 @@ Pour scanner un autre package ajouter un @ComponentScan("votre_package")
 
 Pour la configuration Jersey, il faut créer une classe 
 
-@Configuration
-public class JerseyConfig extends ResourceConfig {
+`@Configuration`
+`public class JerseyConfig extends ResourceConfig {`
 
-	public JerseyConfig() {
-		register(ClASS_A_ENREGISTRER.class);
-		register(DEUXIEME_ClASS_A_ENREGISTRER.class);		
-	}
+	`public JerseyConfig() {`
+		`register(ClASS_A_ENREGISTRER.class);`
+		`register(DEUXIEME_ClASS_A_ENREGISTRER.class);		`
+	`}`
 
-}
+`}`
 
 
 
