@@ -1,2 +1,2 @@
-* [[Modèle de données|les-normes-de-développement/data-principles]]
+* [[Modèle de données|data-principles]]
 * [[Spring-boot en vrac]]
