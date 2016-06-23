@@ -1,2 +1,2 @@
-* [[Modèle de données|data-principles]]
-* [[Spring-boot en vrac]]
+* [[Le modèle de données|le-modèle-de-données]]
+* [[Spring-boot en vrac|spring-boot-en-vrac]]
