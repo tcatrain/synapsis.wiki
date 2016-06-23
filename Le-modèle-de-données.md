@@ -1,3 +1,3 @@
 # Données manipulées
 
-* [[Template pour représenté une donnée |data-template]]
+* [[Template pour représenter une donnée|template-pour-représenter-une-donnée]]
