@@ -10,5 +10,3 @@ A décrire ici :
     * Les outils
     * Les jeux de données
     * etc
-* [[Modéle de données|data-principles]]
-* [[Spring-boot en vrac]]
