@@ -1,5 +1,3 @@
-#Contacts
-
 ### Coach
 Olivier MITON <olivier.miton@capgemini.com>
 
