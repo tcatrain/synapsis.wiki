@@ -9,6 +9,6 @@ Thierry CATRAIN <thierry.catrain@capgemini.com>
 * André IKOUNGA <marvell.ikounga@gmail.com>
 * René HABIB <rene.habib@capgemini.com>
 * Mehdi ALAOUI <medhi.alaoui@gmail.com>
-* Ambroise THOMINE <ambroise.thomine@capgemini.com>
+* Ambroise THOMINE <ambthomine@gmail.com>
 * Mohamed BASRI <basrimohamed@live.fr>
 * Ghislain NGONPA NGANGUEN <ghislain.ngonpa@gmail.com>
